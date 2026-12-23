@@ -1,0 +1,36 @@
+BLOTS LIVE FOR WINDOWS (Windows 10 or 11)
+
+1. Right-click the zip file and choose "Extract All". Don't run it from inside the zip.
+2. Open the Blots Live folder and double-click Blots Live.
+3. Windows may warn that it doesn't know this app, because it has no paid
+   certificate. Choose "More info", then "Run anyway".
+4. The first time, Windows Firewall asks about "Node.js". Tick PRIVATE NETWORKS and
+   choose Allow. Without this, iPads can't join.
+5. The teacher window opens in your browser. Choose questions and open the class.
+   Keep the small Blots Live window open while you play.
+
+The game needs no internet, only Wi-Fi that joins the iPads to this computer. Two things
+do use the internet: uploading PDF, Word, PowerPoint or Excel questions, and
+"iPads on another Wi-Fi?".
+
+If the computer restarts in the middle of a class, open Blots Live again. The class
+comes back paused, with every score. Press Resume.
+
+Help alerts show who is stuck. Open them from Options on the teacher window, but not on
+the screen the class can see. You can also scan the code there with your own phone.
+Options also turns off surprises, cheers, the super attack and the second chance, and
+has simple graphics for iPads that feel slow.
+
+To keep a class garden, choose New class when you open a game, then choose the same
+class next time. Missed questions come back on later days, and the class can play
+against an earlier score. Only nicknames are saved.
+
+Students can write questions. You approve them on the Help alerts page.
+
+Past classes and class gardens are kept on this computer only. They stay there when you get a newer
+version of Blots Live.
+
+iPads can't connect? Check that they are on the same Wi-Fi, and that Windows calls it
+a Private network (Settings, Network & internet, your Wi-Fi, Private network). Some
+school Wi-Fi blocks devices from reaching each other. Then choose
+"iPads on another Wi-Fi?" on the teacher window.

@@ -1,0 +1,24 @@
+BLOTS LIVE FOR MAC (macOS 13.5 or newer, any Mac)
+
+1. Double-click the zip file, then drag Blots Live into your Applications folder.
+2. Open Blots Live. On a Mac other than the one it was made on, macOS blocks it the first
+   time, because it has no paid certificate. Close the message, open System Settings,
+   Privacy & Security, scroll down and choose "Open Anyway".
+3. If macOS asks about incoming connections or your local network, choose Allow.
+   Without this, iPads can't join.
+4. The teacher window opens in your browser. Choose questions and open the class.
+   Keep the small Blots Live window open while you play.
+
+The game needs no internet, only Wi-Fi that joins the iPads to this computer. Two things
+do use the internet: uploading PDF, Word, PowerPoint or Excel questions, and
+"iPads on another Wi-Fi?".
+
+Your question sets are saved in the browser you use, so use the same browser each time.
+Past classes and class gardens are kept on this computer only.
+
+If the computer restarts in the middle of a class, open Blots Live again. The class
+comes back paused, with every score. Press Resume.
+
+iPads can't connect? Check that they are on the same Wi-Fi. Some school Wi-Fi blocks
+devices from reaching each other. Then choose "iPads on another Wi-Fi?" on the teacher
+window.
